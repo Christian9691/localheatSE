@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@source "../js";
+@theme {
+  --font-sans: "Figtree", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --color-lake: #0f3d4c;
+  --color-ink: #12262e;
+  --color-mist: #eef4f3;
+}
+body { background: var(--color-mist); color: var(--color-ink); font-family: var(--font-sans); }
+h1, h2 { font-family: var(--font-display); }
